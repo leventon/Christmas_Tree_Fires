@@ -1,0 +1,31 @@
+{
+    "ID": "CR3",
+
+    "common_name": null,
+
+    "scientific_name": null,
+
+    "experiment_date": null,
+    
+    "units": 
+
+        {
+            "length": "meters",
+            "mass": "grams"
+        },
+
+    "height": null,
+
+    "width": null,
+
+    "initial_mass": null,
+
+    "pretest_mass": 5216,
+
+    "posttest_mass": 1715,
+
+    "branch_predry": null,
+
+    "branch_postdry": null
+
+}
