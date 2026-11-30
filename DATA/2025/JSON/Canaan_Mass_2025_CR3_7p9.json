@@ -1,0 +1,31 @@
+{
+    "ID": "CR3",
+
+    "common_name": "Canaan",
+
+    "scientific_name": "Abies balsamea var. phanerolepis",
+
+    "experiment_date": "December 17, 2025",
+    
+    "units": 
+
+        {
+            "length": "meters",
+            "mass": "grams"
+        },
+
+    "height": 2.04,
+
+    "width": 1.18,
+
+    "initial_mass": 6580,
+
+    "pretest_mass": 4276.3,
+
+    "posttest_mass": 1711.7,
+
+    "branch_predry": 68.2,
+
+    "branch_postdry": 63.2
+
+}
