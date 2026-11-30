@@ -1,0 +1,31 @@
+{
+    "ID": "CR1",
+
+    "common_name": "Canaan Fir",
+
+    "scientific_name": "Abies balsamea var. phanerolepis",
+
+    "experiment_date": "December 17, 2025",
+    
+    "units": 
+
+        {
+            "length": "meters",
+            "mass": "grams"
+        },
+
+    "height": 1.83,
+
+    "width": 1.2,
+
+    "initial_mass": 5380,
+
+    "pretest_mass": 3710.2,
+
+    "posttest_mass": 1589.3,
+
+    "branch_predry": 79.7,
+
+    "branch_postdry": 73.9
+
+}
