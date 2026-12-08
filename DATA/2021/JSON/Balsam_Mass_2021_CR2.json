@@ -1,0 +1,31 @@
+{
+    "ID": "CR2",
+
+    "common_name": "Balsam",
+
+    "scientific_name": "Abies balsamea",
+
+    "experiment_date": "December 16, 2021",
+    
+    "units": 
+
+        {
+            "length": "meters",
+            "mass": "grams"
+        },
+
+    "height": 1.88,
+
+    "width": null,
+
+    "initial_mass": 11920,
+
+    "pretest_mass": 7657.6,
+
+    "posttest_mass": null,
+
+    "branch_predry": null,
+
+    "branch_postdry": null
+
+}
