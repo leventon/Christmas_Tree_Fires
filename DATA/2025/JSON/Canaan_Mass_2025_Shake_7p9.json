@@ -1,0 +1,31 @@
+{
+    "ID": "Shake",
+
+    "common_name": "Canaan",
+
+    "scientific_name": "Abies balsamea var. phanerolepis",
+
+    "experiment_date": "December 17, 2025",
+    
+    "units": 
+
+        {
+            "length": "meters",
+            "mass": "grams"
+        },
+
+    "height": null,
+
+    "width": null,
+
+    "initial_mass": null,
+
+    "pretest_mass": null,
+
+    "posttest_mass": null,
+
+    "branch_predry": 62.6,
+
+    "branch_postdry": 58
+
+}

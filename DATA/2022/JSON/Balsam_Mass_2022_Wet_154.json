@@ -1,0 +1,31 @@
+{
+    "ID": "Wet",
+
+    "common_name": "Balsam",
+
+    "scientific_name": "Abies balsamea",
+
+    "experiment_date": "December 13, 2022",
+    
+    "units": 
+
+        {
+            "length": "meters",
+            "mass": "grams"
+        },
+
+    "height": 1.91,
+
+    "width": null,
+
+    "initial_mass": null,
+
+    "pretest_mass": 13000,
+
+    "posttest_mass": null,
+
+    "branch_predry": 52.5,
+
+    "branch_postdry": 20.7
+
+}
