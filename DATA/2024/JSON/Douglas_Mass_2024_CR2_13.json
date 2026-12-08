@@ -1,0 +1,31 @@
+{
+    "ID": "CR2",
+
+    "common_name": "Douglas",
+
+    "scientific_name": "Pseudotsuga menziesii",
+
+    "experiment_date": "December 19, 2024",
+    
+    "units": 
+
+        {
+            "length": "meters",
+            "mass": "grams"
+        },
+
+    "height": 5.83,
+
+    "width": 3.05,
+
+    "initial_mass": null,
+
+    "pretest_mass": 48.64,
+
+    "posttest_mass": null,
+
+    "branch_predry": null,
+
+    "branch_postdry": null
+
+}
